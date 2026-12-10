@@ -1375,6 +1375,12 @@
 			"description": "A resource for accessible player experiences and connecting with gamers with disabilities.",
 			"additional": "AbleGamers",
 			"url": "https://accessible.games/"
+		},
+		{
+			"title": "Make a game with one switch",
+			"description": "A browser exercise for game makers. Compare two scan speeds and select a highlighted gate with a single Space press or tap.",
+			"additional": "PlayDrop Team",
+			"url": "https://www.playdrop.ai/create/learn/make-a-game-with-one-switch#playtest"
 		}
 	],
 	"htmlAndAria": [
